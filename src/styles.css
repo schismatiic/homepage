@@ -245,6 +245,10 @@ footer {
     justify-content: center;
     margin-top: 10px;
   }
+  .card__container {
+    display: flex;
+    justify-content: center;
+  }
   main h3 {
     align-self: center;
   }
