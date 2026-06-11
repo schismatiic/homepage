@@ -1,9 +1,12 @@
 import "./styles.css";
-const content = document.getElementById("content");
-const template__button = document.createElement("button");
-template__button.className = "template__button";
-template__button.textContent = "Button";
-template__button.addEventListener("click", () => {
-  alert("Hello World!");
+const card_img__container = document.querySelectorAll(
+  ".card__image__container",
+);
+const randomRGB = () => {
+  const random = Math.round(Math.random() * 100 * (64 / 25));
+  return random;
+};
+card_img__container.forEach((container, index) => {
+  container.textContent = "Screenshot of the project";
+  container.style.backgroundColor = `rgb(${randomRGB()},${randomRGB()},${randomRGB()})`;
 });
-content.appendChild(template__button);
